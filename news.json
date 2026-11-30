@@ -1,4 +1,8 @@
 [
+  {"date": "2026-11-30", "type": "open", "store": "スターバックス ティー＆カフェ 明治安田新宿ビル1F店", "pref": "東京都", "storeIdx": 2139},
+  {"date": "2026-11-30", "type": "open", "store": "明治安田新宿ビル B1F店", "pref": "東京都", "storeIdx": 2140},
+  {"date": "2026-11-30", "type": "open", "store": "イオンモール伊達店", "pref": "福島県", "storeIdx": 2141},
+  {"date": "2026-11-30", "type": "open", "store": "イオン豊橋南店", "pref": "愛知県", "storeIdx": 2142},
   {"date": "2026-11-23", "type": "open", "store": "同志社大学図書館店", "pref": "京都府", "storeIdx": 2138},
   {"date": "2026-11-23", "type": "close", "store": "ホリデイ・スクエア豊橋店", "pref": "愛知県"},
   {"date": "2026-11-15", "type": "open", "store": "ビーンズ赤羽エキナカみなみ店", "pref": "東京都", "storeIdx": 2137},
