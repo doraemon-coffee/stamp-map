@@ -27,6 +27,5 @@
   {"date": "2026-09-20", "type": "open", "store": "スターバックス ティー＆カフェ 岡山一番街店", "pref": "岡山県", "storeIdx": 2132},
   {"date": "2026-09-20", "type": "close", "store": "イオンモール熊本店", "pref": "熊本県"},
   {"date": "2026-09-13", "type": "open", "store": "トフロム八重洲タワー店", "pref": "東京都", "storeIdx": 2125},
-  {"date": "2026-09-13", "type": "open", "store": "岩沼店", "pref": "宮城県", "storeIdx": 2126},
-  {"date": "2026-09-06", "type": "open", "store": "長野若槻店", "pref": "長野県", "storeIdx": 2124}
+  {"date": "2026-09-13", "type": "open", "store": "岩沼店", "pref": "宮城県", "storeIdx": 2126}
 ]
